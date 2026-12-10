@@ -56,3 +56,4 @@ DOMAIN-SUFFIX,emby.111449.xyz
 DOMAIN-SUFFIX,5671234.xyz
 DOMAIN-SUFFIX,ccemby.eu.org
 DOMAIN-SUFFIX,gy.meowfly.de
+DOMAIN-SUFFIX,watch.vegatela.com
