@@ -58,3 +58,4 @@ DOMAIN-SUFFIX,ccemby.eu.org
 DOMAIN-SUFFIX,gy.meowfly.de
 DOMAIN-SUFFIX,watch.vegatela.com
 DOMAIN-SUFFIX,play.eoos.top
+DOMAIN-SUFFIX,ca.montahd.com
