@@ -28,7 +28,6 @@ DOMAIN-SUFFIX,toutiao.com
 DOMAIN-SUFFIX,itsmygo.tv
 DOMAIN-SUFFIX,tbagemby.tbag.dpdns.org
 DOMAIN-SUFFIX,www.yuntv.de
-DOMAIN-SUFFIX,emby.yusen.us.ci
 DOMAIN-SUFFIX,yusen.cyou
 DOMAIN-SUFFIX,yusen.cc.cd
 DOMAIN-SUFFIX,afreecatv.com
