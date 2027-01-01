@@ -33,3 +33,4 @@ DOMAIN-SUFFIX,hdhome.org
 DOMAIN-SUFFIX,piggo.me
 DOMAIN-SUFFIX,yuchu.tv
 DOMAIN-SUFFIX,ea139.aytplus.top
+DOMAIN-SUFFIX,em.aytplus.top
